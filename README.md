@@ -1,18 +1,21 @@
-Quick6TiSCH
-============================
+# Quick6TiSCH
 
-This is the open-source code of "Quick6TiSCH: Accelerating Formation of 6TiSCH Networks with TSCH and RPL," to appear in IEEE MASS 2024.
-Quick6TiSCH is implemented on Contiki-NG.
+This repository contains the Contiki-NG implementation of [Quick6TiSCH: Accelerating Formation of 6TiSCH Networks with TSCH and RPL](https://doi.org/10.1109/MASS62177.2024.00020), published in the proceedings of IEEE MASS 2024.
 
-When using this source code, please cite the following paper:
+## Citation
 
-Hongchan Kim, Geonhee Lee, Juhun Shin, Jeongyeup Paek, and Saewoong Bahk, "Quick6TiSCH: Accelerating Formation of 6TiSCH Networks with TSCH and RPL," to appear in IEEE MASS 2024.
+If you use this code, please cite the following paper:
 
-Main application files can be found in examples/Quick6TiSCH/.
-1. udp-server.c contains operations of 6TiSCH/TSCH/RPL root node.
-2. udp-client.c contains operations of non-root node.
-3. project-conf.h introduces various experimental settings and parameters.
-4. node-info.[h, c] contain topology configuration.
+Hongchan Kim, Geonhee Lee, Juhun Shin, Jeongyeup Paek, and Saewoong Bahk, “Quick6TiSCH: Accelerating Formation of 6TiSCH Networks with TSCH and RPL,” in *Proceedings of the 2024 IEEE 21st International Conference on Mobile Ad-Hoc and Smart Systems (MASS)*, Seoul, South Korea, September 2024, pp. 66–74. [DOI: 10.1109/MASS62177.2024.00020](https://doi.org/10.1109/MASS62177.2024.00020).
+
+## Main application files
+
+The main application files are in [`examples/Quick6TiSCH/`](examples/Quick6TiSCH/).
+
+- `udp-server.c` implements the behavior of the root node in the 6TiSCH network.
+- `udp-client.c` implements the behavior of non-root nodes.
+- `project-conf.h` defines the experimental settings and protocol parameters.
+- `node-info.c` and `node-info.h` define the network topology configuration.
 
 ----------------------------
 
